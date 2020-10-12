@@ -1,39 +1,62 @@
-## Frequentemente Comprados Juntos
+# Customer Block
 
-Esse módulo adiciona um bloco na página de produtos, no qual insere todos os produtos que foram comprados frequentemente com o produto da página. É possível editar o título do bloco e quantos produtos serão exibidos nesse bloco. Para habilitar o módulo siga os passos abaixo:
-  - Passo 1: Magento admin --> Lojas --> Configurações --> Configuração
-  - Passo 2: Tab _Magezil_ --> Seção _Frequentemente Comprados Juntos_ --> Grupo _Configurações Gerais_
-  - Passo 3: Habilitar Módulo = Sim
+## Installation
 
-![ScreenShot](https://github.com/santanaluc94/CustomModules_BoughtTogether/blob/master/Readme/magezil-modulo.jpg)
+To download the module by composer, execute this code bellow.
 
-### Configurações Gerais
+```sh
+  composer require magezil/module-customer-block
+```
 
-Esse módulo fornece algumas configurações no admin:
-  - Exibir bloco apenas quando o cliente estiver logado.
-  - Editar título do bloco.
-  - Quantidade dos produtos que serão exibidos no frontend. Para não aplicar o filtro, apenas deixe vazio.
+### Requisitos do Sistema
 
-![ScreenShot](https://github.com/santanaluc94/Magezil_BoughtTogether/blob/master/Readme/configuracoes-gerais.jpg)
+> Requires at least: 2.O
+>
+> Tested up to: 2.3
+>
+> Requires PHP: 7.0
+>
+> Stable tag: 1.0
+>
+> Licenses: OSL-3.0/AFL-3.0
 
-### Configuração dos Cards
+---
 
-Esse módulo fornece algumas configurações para os cards desse bloco:
-  - Exibir botão de adicionar a lista de desejos nos blocos de produtos comprados frequentemente juntos.
-  - Exibir botão de adicionar a lista de comparação na lista de produtos frequentemente comprados juntos.
-  - Exibir quantidade dos produtos para adicionar ao carrinho na lista de produtos frequentemente comprados juntos.
+## Magento Admin
 
-![ScreenShot](https://github.com/santanaluc94/Magezil_BoughtTogether/blob/master/Readme/configuracao-card.jpg)
+This module adds attributes that may or may not block customers individually for the following functionalities:
 
-## Loja
+- Block customer to login
+- Block customer to purchase order
+- Block customer to add items in wishlist
+- Block customer to add items in comparison list
+- Block customer to review products
 
-Segue os resultados da página do produto com todas as configurações habilitadas.
+![ScreenShot](https://github.com/santanaluc94/Magezil_CustomerBlock/blob/master/Readme/Images/en_US/magezil-module.jpg)
 
-> Listagem de produtos:
+To enable this module, follow these steps:
+  - **Step 1:** Magento admin --> Stores -> Settings -> Configurations
+  - **Step 2:** Tab _Magezil_ --> Section _Block Customer_ --> Group _Configurações Gerais_
+  - **Step 3:** Enable Module = Sim
 
-![ScreenShot](https://github.com/santanaluc94/Magezil_BoughtTogether/blob/master/Readme/listagem-produtos.jpg)
+![ScreenShot](https://github.com/santanaluc94/Magezil_CustomerBlock/blob/master/Readme/Images/en_US/general-configurations.jpg)
 
-> Card completo:
+### Block
 
-![ScreenShot](https://github.com/santanaluc94/Magezil_BoughtTogether/blob/master/Readme/card-produto.jpg)
+To block some customer functionality, follow these steps below:
+  - **Step 1:** Magento admin --> Customers --> All Customers --> _Customer_
+  - **Step 2:** Account Information --> _Select attribute_
+  - **Step 3:** Yes/No
 
+### Default Value
+
+This modules provides some settings in admin to set the default values in customer register.
+  - **Customer is Blocked**: Will all customers, when they register, be able to login?
+  - **Customer Can Purchase**: Will all customers, when they register, be able to purchase order?
+  - **Customer Has Wishlist**: Will all customers, when they register, be able to add to wishlist?
+  - **Customer Has Compare List**: Will all customers, when they register, be able to add to comparison list?
+  - **Customer Can Review**: Will all customers, when they register, be able to review products?
+
+![ScreenShot](https://github.com/santanaluc94/Magezil_CustomerBlock/blob/master/Readme/Images/en_US/default-values.jpg)
+
+> For more information see the repository Wiki.
